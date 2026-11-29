@@ -14,7 +14,7 @@
 
 **Tester:** Vladyslav Sukhomlin
 
-**Result:** Passed. See the console run of `iperf_auto.py`.
+**Result:** Passed. See the console run of `legacy/iperf_auto.py`.
 
 | Steps | Expected result |
 | --- | --- |
@@ -44,7 +44,7 @@
 
 ## Run evidence
 
-`python3 iperf_auto.py` on 29 Nov 2026. Client 192.168.0.54, iperf3 3.18.
+`python3 legacy/iperf_auto.py` on 29 Nov 2026. Client 192.168.0.54, iperf3 3.18.
 
 ```
 Run iperf3 -c 192.168.0.68
